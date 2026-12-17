@@ -7,7 +7,7 @@
 
 ## How to contribute
 
-Submit changes as pull requests to the GitHub repository (`github.com/mohammed-abdelghani/android_vendor_samsung_milletlte`), targeting `evox-10`.
+Submit changes as pull requests to the GitHub repository (`github.com/mohammed-abdelghani/android_vendor_samsung_milletlte`), targeting `lineage-18.1`.
 
 ## Change guidelines
 
@@ -29,7 +29,7 @@ Follow the existing history: short imperative subjects.
 
 ## كيفية المساهمة
 
-قدّم التغييرات كطلبات سحب إلى مستودع GitHub (`github.com/mohammed-abdelghani/android_vendor_samsung_milletlte`) مستهدفًا `evox-10`.
+قدّم التغييرات كطلبات سحب إلى مستودع GitHub (`github.com/mohammed-abdelghani/android_vendor_samsung_milletlte`) مستهدفًا `lineage-18.1`.
 
 ## إرشادات التغيير
 
